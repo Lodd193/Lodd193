@@ -1,7 +1,7 @@
 - Hi, I’m Richard. I hold an MSc in Computer Science with distinction, an MBA with a focus on Governance, and a PG Diploma in Strategic Leadership and Management.
 - I’m proficient in Python for EDA/AI/ML, and I'm learning node.js, and React.
 - My interests include software development, ML, and Dev/MLOps.
-- Currently, my focus is on developing a DeBERTa model to classify healthcare complaints using the HCAT.
+- Currently, my focus is on applied NLP and full-stack apps.
 - Reach me either on here or LinkedIn.
 - Fun fact: I am learning to speak Mandarin 請惠鑒.
 
