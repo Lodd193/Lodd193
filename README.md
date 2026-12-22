@@ -1,6 +1,6 @@
 # Richard Lodder
 
-Senior NHS leader who builds AI. I design and build agents, RAG and NLP tools in Python, and I lead the organisational change that makes them stick.
+Senior NHS leader who builds AI. I build agents, RAG and NLP tools in Python, and I focus on getting them to work inside real organisations.
 
 [Website](https://lodd193.github.io) · [LinkedIn](https://www.linkedin.com/in/richard-l-8359041b6/) · [Email](mailto:email-removed)
 
