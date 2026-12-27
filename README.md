@@ -1,31 +1,31 @@
 # Richard Lodder
 
-Senior NHS leader who builds AI. I build agents, RAG and NLP tools in Python, and I focus on getting them to work inside real organisations.
+I lead healthcare transformation. I also build software.
 
-[Website](https://lodd193.github.io) · [LinkedIn](https://www.linkedin.com/in/richard-l-8359041b6/)
+This is where I keep my personal projects. Most are AI agents, retrieval-augmented generation (RAG) and natural language processing (NLP) tools, written in Python.
 
-## Start here
+[richardlodder.com](https://richardlodder.com) · [LinkedIn](https://www.linkedin.com/in/richard-l-8359041b6/)
 
-| Project | What it shows | Stack |
-| --- | --- | --- |
-| [ComplaintApp](https://lodd193.github.io/projects.html#complaintapp) | "What if" proof of concept that simplifies every stage of complaint handling (private code) | Python, TypeScript, LLMs |
-| [CouncilLens](https://github.com/Lodd193/CouncilLens) | Q&A over council minutes, with citations | Python, Streamlit, RAG |
-| [Codebase Intelligence Agent](https://github.com/Lodd193/codebase-intelligent-agent) | An agent that explains a codebase | Python, LLM agent |
-| [Gym Bestie](https://github.com/Lodd193/workout-tracker) | Full-stack PWA with offline sync and tests | Next.js, TypeScript, Supabase |
-| [HCAT complaints classifier](https://lodd193.github.io/projects.html#hcat-classifier) | Multi-label DeBERTa model, macro F1 0.68 (MSc dissertation) | Python, DeBERTa |
-| [PII redactor](https://lodd193.github.io/projects.html#pii-redactor) | Removes personal data from Word documents and PDFs | Python, Microsoft Presidio |
-| [Grocery Remix](https://github.com/Lodd193/Grocery_Remix) | Recipe suggestions from a local LLM | Python, LM Studio, Llama 3.1 8B |
+## Projects
 
-Case studies for every project are on my [website](https://lodd193.github.io/projects.html).
+| Project | What it does | Where it's up to | Built with |
+| --- | --- | --- | --- |
+| [Shared-inbox agent](https://richardlodder.com/projects/shared-inbox-agent.html) | Picks out every concern in an email to a made-up hospital and alerts staff if one is urgent | In progress, accuracy not measured yet (private code) | Python, FastAPI, OpenAI API |
+| [CouncilLens](https://github.com/Lodd193/CouncilLens) | Answers questions about council minutes and shows its sources | In progress, some dates are wrong | Python, Streamlit, ChromaDB |
+| [ComplaintApp](https://richardlodder.com/projects.html#complaintapp) | Case management for complaints | Proof of concept (private code) | Python, TypeScript, LLMs |
+| [Gym Bestie](https://github.com/Lodd193/workout-tracker) | Tracks workouts, even with no signal | Finished enough that I use it myself | Next.js, TypeScript, Supabase |
+| [HCAT complaints classifier](https://richardlodder.com/projects.html#hcat-classifier) | Codes healthcare complaints from their text, macro F1 0.68 | MSc dissertation, 2025 (private code) | Python, DeBERTa |
+| [PII redactor](https://richardlodder.com/projects.html#pii-redactor) | Removes personal data from Word documents and PDFs | Working tool (private code) | Python, Microsoft Presidio |
+| [Grocery Remix](https://github.com/Lodd193/Grocery_Remix) | Suggests recipes using an AI model on your own computer | Prototype | Python, LM Studio, Llama 3.1 8B |
+
+There's more about each one, including what went wrong, on [my website](https://richardlodder.com/projects.html).
 
 ## Background
 
-I've spent most of my career leading services in the NHS and the voluntary sector. At University Hospitals Birmingham I took on a multi-site complaints function under regulatory scrutiny, fixed its performance and sustained it, then moved on to lead a trust-wide clinical administration transformation programme.
+I've spent most of my career leading services in healthcare and the voluntary sector. I started building software because I wanted to understand what was possible.
 
-I'm now specialising in Azure and training in AI security, so I can take an AI system from first idea to secure, reliable production.
+MSc Computer Science with Data Science (Distinction), MBA, PG Dip.
 
-MSc Data Science (Distinction), MBA.
+## Learning
 
-## Skills
-
-Python · Agents, RAG and NLP · TypeScript and Next.js · Git, GitHub Actions, Docker · Statistics · Learning: Azure (AI engineering, MLOps, DevOps), LangGraph, AI security, Terraform, Kubernetes
+**Now:** Azure, LangGraph and AI security. **Next:** TypeScript, Terraform and Kubernetes.
