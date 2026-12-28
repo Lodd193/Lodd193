@@ -1,6 +1,6 @@
 # Richard Lodder
 
-I lead healthcare transformation. I also build software.
+I lead healthcare transformation. I also build AI agents and automation.
 
 This is where I keep my personal projects. Most are AI agents, retrieval-augmented generation (RAG) and natural language processing (NLP) tools, written in Python.
 
